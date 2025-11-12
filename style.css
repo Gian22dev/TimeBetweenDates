@@ -1,0 +1,50 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    background-color: black;
+    align-items: center;
+    justify-content: center;
+}
+
+main{
+    display: flex;
+    text-align: center;
+    margin-bottom: 20px;
+    gap: 20px;
+}
+
+p{
+    color: white;
+}
+
+input{
+    height: 50px;
+    width: 200px;
+    border-radius: 40px;
+}
+
+aside{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+    width: 100px;
+    border-radius: 40px;
+    background-color: white;
+}
